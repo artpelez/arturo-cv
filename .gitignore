@@ -1,0 +1,17 @@
+*.exe
+*.dmg
+*.zip
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Datos sensibles, borradores y duplicados internos
+Fast Forward - Final Curs - Certificat Aptitud*.pdf
+master.encrypted.pdf
+cartas_presentacion_productoras.md
+AndroidManifest.xml
+certificado_escac.png
+descartes/
+versiones_color/
+versiones_diseno/
+subir_a_github/
